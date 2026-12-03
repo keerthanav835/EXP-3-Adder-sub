@@ -1,5 +1,5 @@
 # EXP-3-Adder-sub
-## Design and Verification of Half Adder and Half Subtractor
+## Design and Verification of Half Adder and Half Subtractor 
 ### Aim
 To design and verify basic one-bit arithmetic circuits using Verilog HDL.
 ### Theory / Synopsis
